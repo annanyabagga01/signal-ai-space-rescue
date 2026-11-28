@@ -1,0 +1,6 @@
+{
+  "name": "ANNANYA: THE DIGITAL UNIVERSE",
+  "description": "One Player. Ten Worlds. Infinite Possibilities. An interactive earthy 16-bit pixel-art gaming portfolio for Annanya Bagga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
